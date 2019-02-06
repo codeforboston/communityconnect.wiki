@@ -1,7 +1,7 @@
 # All states
 (X = deprioritized states = wont design for)
 
-|   | iOS  | web  | ios  | web  |
+|   | mobile  | web/iPad  | mobile  | web/iPad  |
 |---|---|---|---|---|
 |   |  admin (list) | admin (list) | user (map) | user (map) |
 | Any  Saved Resource |  X  | SW View  | Client View  | X  |
