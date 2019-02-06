@@ -1,11 +1,11 @@
 # All states
 (X = deprioritized states)
 
-|   |   | iOS  | web  | ios  | web  |
-|---|---|---|---|---|---|
-|   |   |  admin (list) | admin (list) | user (map) | user (map) |
-| Saved Resource |  any | X  | SW View  | Client View  | X  |
-| Saved Resource |  none |  X |  Public | Public  | X  |
+|   | iOS  | web  | ios  | web  |
+|---|---|---|---|---|
+|   |  admin (list) | admin (list) | user (map) | user (map) |
+| Any  Saved Resource |  X  | SW View  | Client View  | X  |
+| No Saved Resource |  X |  Public View | Public View | X  |
 
 
 # High priority states
