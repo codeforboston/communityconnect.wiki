@@ -3,7 +3,7 @@
 
 |   |   | iOS  | web  | ios  | web  |
 |---|---|---|---|---|---|
-|   |   |  admin | admin  | user  | user  |
+|   |   |  admin (list) | admin (list) | user (map) | user (map) |
 | Saved Resource |  any | X  | SW View  | Client View  | X  |
 | Saved Resource |  none |  X |  Public | Public  | X  |
 
