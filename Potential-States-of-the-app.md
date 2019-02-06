@@ -9,7 +9,7 @@
 
 
 # High priority states
-|   | url  | page layout  |
+| view name  | url  | page layout  |
 |---|---|---|
 | SW View  |  cc.com/n/admin?resources=1,2,3 | Resource List (admin)  |
 | Client View  | cc.com/map?resources=1,2,3  | Map (user) |
