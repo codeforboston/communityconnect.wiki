@@ -1,5 +1,5 @@
 # All states
-(X = deprioritized states)
+(X = deprioritized states = wont design for)
 
 |   | iOS  | web  | ios  | web  |
 |---|---|---|---|---|
