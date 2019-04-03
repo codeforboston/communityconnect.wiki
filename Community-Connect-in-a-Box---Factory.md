@@ -14,3 +14,29 @@ Right now a technical person could easily make this happen using the CC code wit
 * We want to make this as easy as possible for a non-techincal person.
 * We don't want any control of their spreadsheet. They are the subject matter experts on the best resources for their clients.
 * Keep it sustainable- make it as easy as possible for these sites to exist with minimal effort from the Community Connect team.
+
+## Early design considerations
+* What will the URLs for these community sites look like?
+* How will we push updates to the community sites?
+* Who is responsible for hosting the site? (CC or Community Site)
+* How should we 'version' the format of the xls?
+
+## and now for some ascii art tech diagrams
+```
+     / \       
+   /     \     
+ /         \   
++—---------—+  
+|  Revere   |  
+|  Clinic   |  
++-----------+  
+               
+[ a CC Site ]  
+     |         
+     |         
+     V         
+ +--------+    
+ | Revere |    
+ |  xls   |    
+ +--------+    
+```
