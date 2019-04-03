@@ -3,11 +3,14 @@ Make it easy for small clinics with lists of (health) resources to get their own
 
 
 ## Current State of things
-Right now a technical person could easily make this happen using the CC code with the following steps:
+Right now a technical person could easily* make this happen using the CC code with the following steps:
 1. Create & publish a spreadsheet with their data
 2. Fork the codebase
 3. Update the spreadsheet id in the codebase to be theirs
 4. Deploy (netlify, heroku, GitHub pages, etc) 
+
+
+*for some definition of easy
 
 
 ## Objectives
