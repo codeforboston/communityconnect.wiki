@@ -21,22 +21,22 @@ Right now a technical person could easily make this happen using the CC code wit
 * Who is responsible for hosting the site? (CC or Community Site)
 * How should we 'version' the format of the xls?
 
-## and now for some ascii art tech diagrams
+## and now for some fabulous ascii art tech diagrams
 ```
-     / \       
-   /     \     
- /         \   
-+—---------—+  
-|  Revere   |  
-|  Clinic   |  
-+-----------+  
+     / \            / \            / \
+   /     \        /     \        /     \     
+ /         \    /         \    /         \   
++—---------—+  +—---------—+  +—---------—+  
+|  Revere   |  |  Everett  |  |  Timtown  |  
+|  Clinic   |  |  Clinic   |  |  Clinic   |  
++-----------+  +-----------+  +-----------+  
                
-[ a CC Site ]  
-     |         
-     |         
-     V         
- +--------+    
- | Revere |    
- |  xls   |    
- +--------+    
+[ a CC Site ]  [ a CC Site ]  [ a CC Site ]  
+      |              |              |        
+      |              |              |        
+      V              V              V        
+ +--------+     +---------+     +---------+    
+ | Revere |     | Everett |     | Timtown |    
+ |  xls   |     |   xls   |     |   xls   |    
+ +--------+     +---------+     +---------+    
 ```
