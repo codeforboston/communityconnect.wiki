@@ -14,6 +14,7 @@ Right now a technical person could easily make this happen using the CC code wit
 * We want to make this as easy as possible for a non-techincal person.
 * We don't want any control of their spreadsheet. They are the subject matter experts on the best resources for their clients.
 * Keep it sustainable- make it as easy as possible for these sites to exist with minimal effort from the Community Connect team.
+* Eventual objective: allow discovery & sharing of data between clinics
 
 ## Early design considerations
 * What will the URLs for these community sites look like?
@@ -32,11 +33,13 @@ Right now a technical person could easily make this happen using the CC code wit
 +-----------+  +-----------+  +-----------+  
                
 [ a CC Site ]  [ a CC Site ]  [ a CC Site ]  
-      |              |              |        
-      |              |              |        
-      V              V              V        
+      |       .       |              |        
+      |      .        |              |        
+      V    |_         V              V        
  +--------+     +---------+     +---------+    
  | Revere |     | Everett |     | Timtown |    
  |  xls   |     |   xls   |     |   xls   |    
  +--------+     +---------+     +---------+    
 ```
+
+Note: The example of allowing Everett to use Revere's data is out of scope right now
