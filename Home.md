@@ -13,5 +13,5 @@
 
 [**Codecademy**](https://www.codecademy.com/)
 
-[**Things to Start With**](https://github.com/firstcontributions/first-contributions)
+[**Learn How to Contribute to a Open Source Repo**](https://github.com/firstcontributions/first-contributions)
 
